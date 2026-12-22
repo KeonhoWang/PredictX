@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# Data files
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Models and generated outputs
+*.pkl
+*.joblib
+*.pth
+*.pt
+*.onnx
+outputs/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
