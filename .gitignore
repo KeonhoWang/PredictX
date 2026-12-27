@@ -19,6 +19,8 @@ data/processed/*
 # Models and generated outputs
 *.pkl
 *.joblib
+!models/predictx_gb_window10.joblib
+!models/predictx_gb_window20.joblib
 *.pth
 *.pt
 *.onnx

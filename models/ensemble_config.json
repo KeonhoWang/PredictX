@@ -1,0 +1,24 @@
+{
+    "model_name": "PredictX",
+    "ensemble_type": "Simple Averaging",
+    "models": [
+        "predictx_gb_window10.joblib",
+        "predictx_gb_window20.joblib"
+    ],
+    "weights": [
+        0.5,
+        0.5
+    ],
+    "rolling_windows": [
+        10,
+        20
+    ],
+    "rul_cap": 125,
+    "target": "Remaining Useful Life (RUL)",
+    "evaluation": {
+        "test_engines": 100,
+        "mae": 12.1873,
+        "rmse": 17.4716,
+        "r2": 0.8099
+    }
+}
