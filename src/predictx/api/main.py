@@ -4,12 +4,21 @@ from pydantic import BaseModel
 import pandas as pd
 
 from predictx.models.inference import predict_engine_rul
+from fastapi.middleware.cors import CORSMiddleware
 
 
 app = FastAPI(
     title="PredictX API",
     description="AI-powered predictive maintenance and RUL prediction.",
     version="1.0.0",
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 
